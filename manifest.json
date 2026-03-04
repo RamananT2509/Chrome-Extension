@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Background Color Changer",
+  "version": "1.0",
+  "description": "Dynamically change the background color of any website",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "images/download (1).png",
+    "48": "images/download (1).png",
+    "128":"images/download (1).png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
+

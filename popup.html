@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Background Color Changer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Background Color Changer</h2>
+    
+    <div class="color-picker-section">
+      <label for="colorPicker">Choose Background Color:</label>
+      <div class="color-input-wrapper">
+        <input type="color" id="colorPicker" value="#ffffff">
+        <input type="text" id="colorText" value="#ffffff" placeholder="#ffffff">
+      </div>
+    </div>
+
+    <div class="preset-colors">
+      <p>Quick Colors:</p>
+      <div class="preset-buttons">
+        <button class="preset-btn" data-color="#ffffff">White</button>
+        <button class="preset-btn" data-color="#000000">Black</button>
+        <button class="preset-btn" data-color="#f0f0f0">Light Gray</button>
+        <button class="preset-btn" data-color="#333333">Dark Gray</button>
+        <button class="preset-btn" data-color="#ffebee">Pink</button>
+        <button class="preset-btn" data-color="#e3f2fd">Blue</button>
+      </div>
+    </div>
+
+    <div class="button-group">
+      <button id="applyBtn" class="apply-btn">Apply</button>
+      <button id="resetBtn" class="reset-btn">Reset</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
